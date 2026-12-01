@@ -1,8 +1,5 @@
 {
   "seen_ids": [
-    "40e28b85b11419f0674aea32143b29b2",
-    "fce9cc24dcd647ed716649a5170386dc",
-    "310851b921a7f33bf76ad35d0c2d1262",
     "44a9ea784d56a45e643cebfcbaba027d",
     "93c851ee19ce674e9aad1ed974d458a3",
     "697ca4293911431ddbdd6bf17218280c",
@@ -199,7 +196,10 @@
     "bc7258925ab25e15c808c80d54aafc51",
     "57dbd87863e5290a33760dddeb2b7c4f",
     "d91c7ad781f03678646972e655b04ee5",
-    "e89edd4c30938e96b21acc48c20c7203"
+    "e89edd4c30938e96b21acc48c20c7203",
+    "88c777bac6e5f81417c5167eeabf77fa",
+    "4ce328ee22a2116abc2a02f1c76b0658",
+    "15d1b33af12acd57fc1a9a21806ad272"
   ],
   "first_run": false,
   "cookies": [
@@ -210,8 +210,8 @@
       "path": "/"
     }
   ],
-  "last_check": "2026-12-01T01:25:24.634818",
-  "done_for_date": "2026-11-30",
+  "last_check": "2026-12-01T04:25:26.688063",
+  "done_for_date": "2026-12-01",
   "consecutive_failures": 0,
-  "cooldown_until": "2026-12-01T11:25:24.634784+07:00"
+  "cooldown_until": null
 }
