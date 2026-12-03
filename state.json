@@ -205,12 +205,12 @@
   "cookies": [
     {
       "name": "com_at",
-      "value": "gRoXgadCnCoNp4xCv_omPY3CnCol6ql4zCoWMgRo437pRa7uKlSJRzqlyniAC37pq37u2PuWDc_lflSmCnIe7TbzKTq3ATYxATq0Xzqe1zbVmcY6AzbUScjK1lCACLazu3uWRcbeCnZF4PYAOlZp-3Yy2gbpuawoucClfP9pOP_AC3YVRcbFXawoucClfTIsAzIlOl9zXLbUuP9U.3ZpZlSDELbyOv_omPhp-PZu.3ZpZlSDELbyOv_oAeaoXPZpRawoucClfP9pOP_ACGbVXlSJyzqK7TS6XTSTwv_oughdCnSswnIeRzqlRTq3Ol9U2G7pEawUF3Y6CnComL_lOl9UF3Y6CnCoAeaouP9xCv_oq375CnZcmPhzu.xMpCAo5wNchEY2YuIuyXka1NIl7WXvTjo1rE7c4YxRHxs",
+      "value": "gRoXgadCnCoNp4xCv_omPY3CnCol6ql4zCoWMgRo437pRa7uKlSJRzqlyniAC37pq37u2PuWDc_lflSUKT7x4cbxwebl4njeFcjoSzjrZcSe1nYUmnITRzILKlCACLazu3uWRcbeCnZF4PYAOlZp-3Yy2gbpuawoucClfP9pOP_AC3YVRcbFXawoucClfTIsAzIlOl9zXLbUuP9U.3ZpZlSDELbyOv_omPhp-PZu.3ZpZlSDELbyOv_oAeaoXPZpRawoucClfP9pOP_ACGbVXlSJyzqK7TS3RzIl1v_oughdCnSswnIeRnId4TS0Ol9U2G7pEawUF3Y6CnComL_lOl9UF3Y6CnCoAeaouP9xCv_oq375CnZcmPhzu.xMu-SbVF0g5b19i7.-eipiY814AgF7yOWDnvGr_2J3ez6",
       "domain": "community.cikal.co.id",
       "path": "/"
     }
   ],
-  "last_check": "2026-12-03T04:30:33.271179",
+  "last_check": "2026-12-03T04:35:30.687735",
   "done_for_date": "2026-12-02",
   "consecutive_failures": 0,
   "cooldown_until": "2026-12-03T10:10:26.456932+07:00"
