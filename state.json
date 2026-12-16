@@ -1,8 +1,5 @@
 {
   "seen_ids": [
-    "731c4ef7793cd9011f01f320d3e3ee00",
-    "af091a20be48b835150bc2f969374a93",
-    "98702ecaaec14d274cc84d004fda4ba7",
     "d0453df52de4409776d7e5d2fcbe0f71",
     "0349ef3604adaa85aa41349496a05aaf",
     "e7be3818eff37c4a556797442167964b",
@@ -199,19 +196,22 @@
     "487f425d28d6c5dc69cdcc04942de585",
     "4b4a643d008f5aaf43028ad3055556f2",
     "033838577d3b78f71791b8f81b847b98",
-    "9e4119e3a00c61b4db425edf1ed8b2b7"
+    "9e4119e3a00c61b4db425edf1ed8b2b7",
+    "40eb33ea91aaea2cf965878786a12333",
+    "2197891dce295437f3e8745628680bf8",
+    "c1b05b170f433b7e7cb0f7711fb93c5b"
   ],
   "first_run": false,
   "cookies": [
     {
       "name": "com_at",
-      "value": "gRoXgadCnCoNp4xCv_omPY3CnCol6ql4zCoWMgRo437pRa7uKlSJRzqlyniAC37pq37u2PuWDc_lflSx4Tjl1cI3yzYTqe76qTqxAeqx1njzCnbe1cI0wcI0FlCACLazu3uWRcbeCnZF4PYAOlZp-3Yy2gbpuawoucClfP9pOP_AC3YVRcbFXawoucClfTIsAzIlOl9zXLbUuP9U.3ZpZlSDELbyOv_omPhp-PZu.3ZpZlSDELbyOv_oAeaoXPZpRawoucClfP9pOP_ACGbVXlSJyzqKwTqK4zqlyv_oughdCnSswnI3XTITwTSsOl9U2G7pEawUF3Y6CnComL_lOl9UF3Y6CnCoAeaouP9xCv_oq375CnZcmPhzu.xM2CnoNrqd3P_fRAIzKYrWqlp4bn3QYixDGywqbUPpHFx",
+      "value": "gRoXgadCnCoNp4xCv_omPY3CnCol6ql4zCoWMgRo437pRa7uKlSJRzqlyniAC37pq37u2PuWDc_lflSeyeZlyzqmSTYxATI6ye7lwnYeFTILCnjdwTj0FcZxFlCACLazu3uWRcbeCnZF4PYAOlZp-3Yy2gbpuawoucClfP9pOP_AC3YVRcbFXawoucClfTIsAzIlOl9zXLbUuP9U.3ZpZlSDELbyOv_omPhp-PZu.3ZpZlSDELbyOv_oAeaoXPZpRawoucClfP9pOP_ACGbVXlSJyzqKwzjeqnjT4v_oughdCnSswnI3Xnjs1Tq6Ol9U2G7pEawUF3Y6CnComL_lOl9UF3Y6CnCoAeaouP9xCv_oq375CnZcmPhzu.xMC5JSidcqctiFlkcF5Wgw5GsZEUFU3q1oU0OFJVj9Nn5",
       "domain": "community.cikal.co.id",
       "path": "/"
     }
   ],
-  "last_check": "2026-12-16T07:50:27.313808",
-  "done_for_date": "2026-12-15",
+  "last_check": "2026-12-16T23:30:36.133593",
+  "done_for_date": "2026-12-17",
   "consecutive_failures": 0,
-  "cooldown_until": "2026-12-16T17:50:27.313788+07:00"
+  "cooldown_until": null
 }
